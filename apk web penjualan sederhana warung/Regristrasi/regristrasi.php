@@ -37,4 +37,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <button class="btn btn-full" type="submit">Daftar</button>
   </form>
   <p class="auth-foot">Sudah memiliki akun? &nbsp;<a href="login.php">Login</a></p>
-</div></body></html>
+</div></body>
+</html>
